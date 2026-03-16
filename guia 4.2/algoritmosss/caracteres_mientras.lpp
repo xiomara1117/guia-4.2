@@ -1,0 +1,14 @@
+entero contador
+caracter letra
+
+inicio
+    contador <- 0
+    lea letra
+
+    mientras letra <> '.' haga
+        contador <- contador + 1
+        lea letra
+    fin mientras
+
+    escriba contador
+fin

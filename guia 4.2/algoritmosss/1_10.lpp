@@ -1,0 +1,11 @@
+entero i
+
+Inicio
+    i <- 10
+    
+    mientras i >= 1 haga
+        escriba i
+        i <- i - 1
+    fin mientras
+
+Fin

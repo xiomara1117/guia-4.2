@@ -1,0 +1,9 @@
+entero i
+
+Inicio
+
+    para i <- 1 hasta 10 haga
+        escriba 11 - i
+    fin para
+
+Fin

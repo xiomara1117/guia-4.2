@@ -1,0 +1,14 @@
+entero contador
+caracter letra
+
+inicio
+    contador <- 0
+
+    repita
+        lea letra
+        contador <- contador + 1
+    hasta letra = 'z'
+
+    escriba contador
+
+fin

@@ -1,0 +1,15 @@
+entero edad
+
+Inicio
+
+    escriba "Ingrese su edad: "
+    lea edad
+
+    mientras edad < 0 haga
+        escriba "Edad incorrecta, ingrese nuevamente: "
+        lea edad
+    fin mientras
+
+    escriba "Edad registrada: ", edad
+
+Fin

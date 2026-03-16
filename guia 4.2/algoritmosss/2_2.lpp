@@ -1,0 +1,14 @@
+entero n, i
+
+Inicio
+    escriba "Ingrese el valor de n: "
+    lea n
+    
+    i <- 2
+    
+    mientras i <= n haga
+        escriba i
+        i <- i + 2
+    fin mientras
+
+Fin

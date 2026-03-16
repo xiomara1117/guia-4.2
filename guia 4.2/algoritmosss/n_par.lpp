@@ -1,0 +1,18 @@
+entero N, i, suma
+
+Inicio
+    escriba "Ingrese el valor de N: "
+    lea N
+    
+    i <- 1
+    suma <- 0
+    
+    mientras i <= N haga
+        si i mod 2 = 0 entonces
+            suma <- suma + i
+        fin si
+        i <- i + 1
+    fin mientras
+    
+    escriba "La suma de los numeros pares es: ", suma
+Fin

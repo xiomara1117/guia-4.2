@@ -1,0 +1,14 @@
+entero n, i
+
+Inicio
+    escriba "Ingrese el valor de n: "
+    lea n
+
+    i <- 1
+
+    repita
+        escriba i
+        i <- i + 1
+    hasta i > n
+
+Fin
